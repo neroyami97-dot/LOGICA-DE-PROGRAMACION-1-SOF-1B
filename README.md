@@ -53,14 +53,8 @@ LOGICA-DE-PROGRAMACION-1-SOF-1B/
 
 ## Requisitos y ejecución
 
-El sistema utiliza únicamente la biblioteca estándar de Python 3 (no requiere dependencias externas).
+El sistema utiliza únicamente Python 3 y su biblioteca estándar (no requiere instalar librerías externas).
 
-1. Clonar o descargar el repositorio:
-   ```bash
-   git clone [https://github.com/neroyami97-dot/LOGICA-DE-PROGRAMACION-1-SOF-1B.git](https://github.com/neroyami97-dot/LOGICA-DE-PROGRAMACION-1-SOF-1B.git)
-   cd LOGICA-DE-PROGRAMACION-1-SOF-1B
-   ```
-2. Ejecutar el programa:
-   ```bash
-   python main.py
-   ```
+1. Hacer clic en el botón verde **Code** y seleccionar **Download ZIP**.
+2. Descomprimir la carpeta descargada en la computadora.
+3. Abrir la carpeta en Visual Studio Code (o cualquier editor de Python) y ejecutar el archivo `main.py`.
