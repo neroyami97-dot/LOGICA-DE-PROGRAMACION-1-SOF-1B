@@ -2,8 +2,8 @@
 
 - **Proyecto Integrador:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 - **Asignatura:** Lógica de Programación
-- **Integrante:** Yandry Sneyder Avilés Shiguango
-- **Fecha:** Diciembre 2026
+- **Integrante:** Sneyder Yandry Aviles Shiguango
+- **Fecha:** 13 de Diciembre del 2026
 
 ---
 
